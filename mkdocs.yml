@@ -1,0 +1,16 @@
+site_name: Mes Notes Réseau & Sécu
+theme:
+  name: material
+  language: en
+  palette:
+    scheme: slate # Mode sombre par défaut
+    primary: indigo
+  features:
+    - content.code.copy # add copy button on code
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
