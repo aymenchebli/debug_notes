@@ -1,14 +1,21 @@
-site_name: Mes Notes Réseau & Sécu
+site_name: Network & Security Runbooks
 theme:
   name: material
   language: en
   palette:
-    scheme: slate # Mode sombre par défaut
+    scheme: slate
     primary: indigo
   features:
-    - content.code.copy # add copy button on code
+    - content.code.copy
     - search.suggest
     - search.highlight
+
+nav:
+  - Home: index.md
+  - Palo Alto:
+      - Routing & Sessions: palo-alto/troubleshooting.md
+  - FortiGate:
+      - IPsec VPN Debug: fortigate/vpn-ipsec.md
 
 markdown_extensions:
   - pymdownx.highlight:
